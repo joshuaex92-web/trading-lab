@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08090D"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="style.css"><title>Trading Lab - Practise. Analyse. Improve.</title><meta name="description" content="Paper trading with real market prices, a trading journal and performance analytics."></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08090D"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="style.css"><title>Trading Lab - Practise. Analyse. Improve.</title><meta name="description" content="Paper trading with real market prices, a trading journal and performance analytics."></head>
 <body>
-<header class="nav"><span class="logo"><span class="mark"></span>Trading Lab</span><nav><a class="btn" href="login.html">Log in</a><a class="btn btn-primary" href="register.html">Create account</a></nav></header>
+<header class="nav"><span class="logo"><img class="logo-img" src="logo.svg" alt="" width="30" height="30">Trading Lab</span><nav><a class="btn" id="nav-login" href="login.html">Log in</a><a class="btn btn-primary" id="nav-cta" href="register.html">Create account</a></nav></header>
 <div class="tape" id="tape"></div>
 <div class="wrap">
 <section class="hero"><div>
 <span class="pill">Paper trading &middot; Journal &middot; Analytics</span>
 <h1>Practise the trade <em>before you risk the money.</em></h1>
 <p class="lead">Trading Lab pairs a paper-trading account with a journal and analytics, so you can see what is working in your trading and what is not.</p>
-<a class="btn btn-primary" href="register.html" style="padding:13px 26px;font-size:15px">Start practising</a>
+<a class="btn btn-primary" id="hero-cta" href="register.html" style="padding:13px 26px;font-size:15px">Start practising</a>
 <p class="muted" style="font-size:13px;margin-top:14px">Forex, gold, indices and crypto. Simulated money only.</p></div>
 <div class="ticket glass-strong" aria-hidden="true">
 <div class="trow"><b style="font-size:17px">XAUUSD</b><span class="tag">Gold</span></div>
@@ -34,4 +34,13 @@
 <p class="foot">Trading Lab is a simulation tool for education. It is not financial advice and no real money is traded. Charts and prices by TradingView; data may be delayed.</p>
 </div>
 <script src="tv-widgets.js"></script><script>TLW.tape(document.getElementById("tape"));</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="config.js"></script><script src="supabase-client.js"></script>
+<script>
+// If you are already logged in, the buttons take you to your dashboard instead.
+if (window.sb) { window.sb.auth.getSession().then(function (r) {
+  if (!(r.data && r.data.session)) return;
+  var l = document.getElementById("nav-login"), c = document.getElementById("nav-cta"), h = document.getElementById("hero-cta");
+  l.textContent = "Open dashboard"; l.href = "dashboard.html"; c.style.display = "none"; h.textContent = "Open your dashboard"; h.href = "dashboard.html";
+}); }
+</script>
 </body></html>

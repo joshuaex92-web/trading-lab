@@ -33,7 +33,7 @@
     var content = document.getElementById("page-content");
     var app = document.createElement("div"); app.className = "app";
     app.innerHTML =
-      '<aside class="sidebar" id="sidebar"><div class="brand logo"><span class="mark"></span><span class="lbl">Trading Lab</span></div>' +
+      '<aside class="sidebar" id="sidebar"><div class="brand logo"><img class="logo-img" src="logo.svg" alt="" width="30" height="30"><span class="lbl">Trading Lab</span></div>' +
       "<nav>" + NAV.map(function (n) { return link(n); }).join("") + "</nav>" +
       '<div class="side-foot"><div class="who" id="who"></div><button class="btn btn-sm" id="collapse">Collapse</button><button class="btn btn-sm" id="logout">Log out</button></div></aside>' +
       '<div class="main"><div class="tape" id="tape"></div>' +
@@ -59,7 +59,8 @@
   async function start() {
     var content = document.getElementById("page-content");
     if (!window.tlConfigured) {
-      content.innerHTML = '<div class="notice bad" style="margin:20px">Setup needed: open config.js and paste your Supabase URL and anon key.</div>';
+      content.innerHTML = '';
+      var n = document.createElement('div'); n.className = 'notice bad'; n.style.margin = '20px'; n.textContent = window.tlProblem; content.appendChild(n);
       return;
     }
     var r = await window.sb.auth.getSession();
