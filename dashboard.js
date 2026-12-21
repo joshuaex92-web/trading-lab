@@ -109,7 +109,7 @@
       chips.appendChild(btn);
     });
     $("create").addEventListener("click", async function () {
-      var c = parseFloat($("custom").value), amount = isNaN(c) ? chosen, msg = $("cmsg");
+      var c = parseFloat($("custom").value), amount = isNaN(c) ? chosen : c, msg = $("cmsg");
       if (!(amount >= 100)) { msg.textContent = "Enter at least 100."; return; }
       var r = await sb.from("trading_accounts").insert({ user_id: user.id, name: "Demo account", currency: "USD", initial_balance: amount, balance: amount });
       if (r.error) { msg.textContent = r.error.message; return; }
