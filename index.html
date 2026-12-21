@@ -1,22 +1,37 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08090D"><link rel="stylesheet" href="css/style.css"><title>Trading Lab - Practise. Analyse. Improve.</title><meta name="description" content="Paper trading with real market prices, a trading journal and performance analytics."></head>
-<body><div class="wrap">
-<header class="topbar"><span class="logo"><i></i>Trading Lab</span><nav><a class="btn" href="login.html">Log in</a><a class="btn btn-primary" href="register.html">Create account</a></nav></header>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08090D"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="style.css"><title>Trading Lab - Practise. Analyse. Improve.</title><meta name="description" content="Paper trading with real market prices, a trading journal and performance analytics."></head>
+<body>
+<header class="nav"><span class="logo"><span class="mark"></span>Trading Lab</span><nav><a class="btn" href="login.html">Log in</a><a class="btn btn-primary" href="register.html">Create account</a></nav></header>
+<div class="tape" id="tape"></div>
+<div class="wrap">
 <section class="hero"><div>
-<h1>Practise the trade before you risk the money.</h1>
+<span class="pill">Paper trading &middot; Journal &middot; Analytics</span>
+<h1>Practise the trade <em>before you risk the money.</em></h1>
 <p class="lead">Trading Lab pairs a paper-trading account with a journal and analytics, so you can see what is working in your trading and what is not.</p>
-<a class="btn btn-primary" href="register.html" style="padding:13px 24px">Start practising</a>
-<p class="muted" style="font-size:13px;margin-top:14px">Forex, gold, indices, stocks and crypto. Simulated money only.</p></div>
-<div class="ticket glass-strong" aria-hidden="true"><div class="row"><b>XAUUSD</b><span class="tag">Buy</span></div>
-<div class="grid2"><div class="cell">Entry<b>Your value</b></div><div class="cell">Stop loss<b>Your value</b></div><div class="cell">Take profit<b>Your value</b></div><div class="cell">Risk %<b>Your value</b></div></div>
-<div class="btn btn-primary" style="width:100%;margin-top:14px">Place paper order</div></div></section>
+<a class="btn btn-primary" href="register.html" style="padding:13px 26px;font-size:15px">Start practising</a>
+<p class="muted" style="font-size:13px;margin-top:14px">Forex, gold, indices and crypto. Simulated money only.</p></div>
+<div class="ticket glass-strong" aria-hidden="true">
+<div class="trow"><b style="font-size:17px">XAUUSD</b><span class="tag">Gold</span></div>
+<div class="tabs"><span class="buy">Buy</span><span class="sell">Sell</span></div>
+<div class="g2"><div class="cell">Entry<b>Your price</b></div><div class="cell">Size<b>Your lots</b></div><div class="cell">Stop loss<b>Your price</b></div><div class="cell">Take profit<b>Your price</b></div></div>
+<div class="btn btn-primary" style="width:100%;margin-top:14px;padding:12px">Place paper order</div></div></section>
+
 <section class="features">
-<div class="glass"><h3>Paper trading on real prices</h3><p>Market, limit and stop orders with spreads, commission and slippage you control.</p></div>
-<div class="glass"><h3>Position sizing</h3><p>Risk a fixed percentage using each instrument's real contract size and tick value.</p></div>
-<div class="glass"><h3>Trading journal</h3><p>Record the reason, the emotion and the mistake for every trade, with screenshots.</p></div>
-<div class="glass"><h3>Analytics</h3><p>Equity curve, drawdown, expectancy and results by strategy, session and instrument.</p></div>
-<div class="glass"><h3>AI analyst</h3><p>Reviews your own records for overtrading and inconsistent risk. It never places trades.</p></div>
-<div class="glass"><h3>Private by design</h3><p>Every account is isolated with row-level security. Nobody sees your data but you.</p></div>
+<div class="feat glass"><div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h13l-4-4M17 17H4l4 4"/></svg></div><h3>Paper trading</h3><p>Market, limit and stop orders with spreads, commission and slippage you control.</p></div>
+<div class="feat glass"><div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg></div><h3>Position sizing</h3><p>Risk a fixed percentage using each instrument's contract size and tick value.</p></div>
+<div class="feat glass"><div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M5 17a3 3 0 013-3h11"/></svg></div><h3>Trading journal</h3><p>Record the reason, the emotion and the mistake for every trade, with screenshots.</p></div>
+<div class="feat glass"><div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V10M12 20V4M19 20v-7"/></svg></div><h3>Analytics</h3><p>Equity curve, drawdown and results by strategy, session and instrument.</p></div>
+<div class="feat glass"><div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></div><h3>AI analyst</h3><p>Reviews your own records for overtrading and inconsistent risk. It never places trades.</p></div>
+<div class="feat glass"><div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></div><h3>Private by design</h3><p>Row-level security keeps every account isolated. Nobody sees your data but you.</p></div>
 </section>
-<p class="foot">Trading Lab is a simulation tool for education. It is not financial advice and no real money is traded.</p>
-</div></body></html>
+
+<section class="steps">
+<div class="glass"><b>01</b><h3>Open a demo account</h3><p>Choose a virtual balance from $1,000 to $100,000.</p></div>
+<div class="glass"><b>02</b><h3>Trade and journal</h3><p>Take trades on real market charts and note why you took them.</p></div>
+<div class="glass"><b>03</b><h3>Review and improve</h3><p>Let your own numbers show your strengths and weak habits.</p></div>
+</section>
+<section class="cta glass-strong"><h2>Ready to train like a pro?</h2><p class="muted" style="margin:0 0 18px">Free to start. No real money involved.</p><a class="btn btn-primary" href="register.html" style="padding:12px 26px">Create your account</a></section>
+<p class="foot">Trading Lab is a simulation tool for education. It is not financial advice and no real money is traded. Charts and prices by TradingView; data may be delayed.</p>
+</div>
+<script src="tv-widgets.js"></script><script>TLW.tape(document.getElementById("tape"));</script>
+</body></html>
