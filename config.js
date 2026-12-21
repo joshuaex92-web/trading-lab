@@ -2,6 +2,6 @@
 // Supabase dashboard > Project Settings > API.
 // The "anon public" key is designed to be public. NEVER paste the "service_role" key here.
 window.TRADING_LAB_CONFIG = {
-  SUPABASE_URL: "PASTE_YOUR_PROJECT_URL_HERE",
-  SUPABASE_ANON_KEY: "PASTE_YOUR_ANON_PUBLIC_KEY_HERE"
+  SUPABASE_URL: "https://vkoilvgreqiwepegubyc.supabase.co/rest/v1/",
+  SUPABASE_ANON_KEY: "sb_publishable_cqKa-auNztPsl1lCt79QBg_Jo-0OTN2"
 };
