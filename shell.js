@@ -2,6 +2,7 @@
 // Each app page sets <body data-page="Title" data-nav="file.html"> and keeps its content inside <main id="page-content">.
 (function () {
   var I = {
+    home: '<path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/>',
     grid: '<rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/>',
     line: '<path d="M3 17l5-6 4 3 8-9"/><path d="M3 21h18"/>',
     swap: '<path d="M7 7h13l-4-4M17 17H4l4 4"/>',
@@ -18,7 +19,7 @@
   function svg(name) { return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + I[name] + "</svg>"; }
   // [file, label, icon, show on mobile bottom bar]
   var NAV = [
-    ["dashboard.html", "Overview", "grid", 1], ["charts.html", "Charts", "line", 1], ["paper-trading.html", "Paper Trading", "swap", 1],
+    ["dashboard.html", "Home", "home", 1], ["charts.html", "Charts", "line", 1], ["paper-trading.html", "Paper Trading", "swap", 1],
     ["watchlist.html", "Watchlist", "star", 0], ["calculator.html", "Position Calculator", "calc", 0], ["journal.html", "Trading Journal", "book", 1],
     ["analytics.html", "Analytics", "bars", 0], ["daily.html", "Daily Statistics", "clock", 0], ["strategies.html", "Strategies", "layers", 0],
     ["calendar.html", "Trading Calendar", "cal", 0], ["ai-analyst.html", "AI Analyst", "spark", 0], ["settings.html", "Settings", "gear", 0]
